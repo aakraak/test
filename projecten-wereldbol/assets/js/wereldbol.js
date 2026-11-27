@@ -533,7 +533,7 @@
 			var behind = cosC < 0.05;
 			m.el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
 			m.el.style.opacity = behind ? 0 : Math.min(1, cosC * 4).toFixed(2);
-			m.el.style.zIndex = Math.round(cosC * 100) + 100;
+			m.el.style.zIndex = Math.max(1, Math.round(cosC * 100));
 			if (m.behind !== behind) {
 				m.behind = behind;
 				m.el.classList.toggle('is-behind', behind);

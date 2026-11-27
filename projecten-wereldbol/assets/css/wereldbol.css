@@ -28,6 +28,9 @@
 /* Wereldbol */
 .pwb__stage {
 	position: relative;
+	/* Eigen stapelcontext: de z-index van de puntjes geldt alleen binnen de wereldbol,
+	   zodat dropdowns, menu's en popups van de site er gewoon overheen vallen. */
+	isolation: isolate;
 	width: 100%;
 	aspect-ratio: 1 / 1;
 	cursor: grab;
